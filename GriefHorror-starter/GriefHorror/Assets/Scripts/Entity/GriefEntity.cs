@@ -259,4 +259,4 @@ namespace GriefHorror.Entity
             Gizmos.DrawWireSphere(_lastKnownPos, searchRadius);
         }
     }
-}
+} 
